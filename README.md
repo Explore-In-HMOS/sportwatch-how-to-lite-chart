@@ -1,0 +1,51 @@
+> **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS-Wearable Index](https://github.com/Explore-In-HMOS-Wearable/hmos-index).
+
+# LiteChart
+
+This app shows how to use line chart and bar chart.
+
+# Preview
+
+<div>
+  <img src="screenshots/1.PNG" width="25%">
+  <img src="screenshots/2.PNG" width="25%">
+</div>
+
+# Use Cases
+
+- Create line chart and bar chart.
+
+# TechStack
+
+- **Languages**: HML, JS
+- **Frameworks**: 4.0.0(10)
+- **Tools**: DevEco Studio Version 5.1.1.830
+
+# Directory Structure
+
+```
+entry/src/main/js/MainAbility
+│   app.js
+│   
+└───pages
+    └───index
+            index.css
+            index.hml
+            index.js
+
+```
+
+# Constraints and Restrictions
+
+## Supported Device
+
+- Huawei Sport (Lite) Watch GT 4/5/6
+- Huawei Sport (Lite) GT4/5 Pro
+- Huawei Sport (Lite) Fit 3/4
+- Huawei Sport (Lite) D2
+- Huawei Sport (Lite) Ultimate
+
+# License
+
+**LiteChart** is distributed under the terms of the MIT License
+See the [LICENSE](./LICENSE) for more information.

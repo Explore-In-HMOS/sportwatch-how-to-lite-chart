@@ -1,0 +1,25 @@
+<div class="container">
+    <swiper style='width: 100%; height: 100%;'>
+        <div style='width: 100%; height: 100%; flex-direction: column; align-items: center; justify-content: center;'>
+            <div style='width: 100%; height: 20%; flex-direction: column; align-items: center;
+                    justify-content: center;'>
+                <text>Line Chart</text>
+            </div>
+            <chart style="width: 80%; height: 60%;" type="line" ref="linechart"
+                   options="{{ lineOps }}"
+                   datasets="{{ lineData }}"></chart>
+            <input style="width: 100%; height: 20%; background-color: transparent;" type="button" value="Add data"
+                   onclick="addLineData"/>
+        </div>
+        <div style='width: 100%; height: 100%; flex-direction: column; align-items: center;
+                justify-content: flex-start;'>
+            <div style='width: 100%; height: 20%; flex-direction: column; align-items: center;
+                    justify-content: center;'>
+                <text>Bar Chart</text>
+            </div>
+            <chart style="width: 80%; height: 60%;" type="bar" ref="barchart"
+                   options="{{ barOps }}"
+                   datasets="{{ barData }}"></chart>
+        </div>
+    </swiper>
+</div>
