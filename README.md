@@ -15,7 +15,7 @@ This app shows how to use line chart and bar chart.
 
 - Create line chart and bar chart.
 
-# TechStack
+# Tech Stack
 
 - **Languages**: HML, JS
 - **Frameworks**: 4.0.0(10)

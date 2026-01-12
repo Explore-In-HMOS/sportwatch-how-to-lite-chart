@@ -5,24 +5,24 @@ export default {
                 strokeColor: '#ff05ecb6',
                 fillColor: '#ff64f309',
                 data: [20, 50, 30, 70, 10],
-                gradient: false,
+                gradient: false
             }
         ],
         lineOps: {
             xAxis: {
                 min: 0,
                 max: 20,
-                display: false,
+                display: false
             },
             yAxis: {
                 min: 0,
                 max: 100,
-                display: false,
+                display: false
             },
             series: {
                 lineStyle: {
                     width: "5px",
-                    smooth: true,
+                    smooth: true
                 },
                 headPoint: {
                     shape: "circle",
@@ -30,18 +30,18 @@ export default {
                     strokeWidth: 5,
                     fillColor: '#ff64f309',
                     strokeColor: '#ffff0000',
-                    display: true,
+                    display: true
                 },
                 loop: {
                     margin: 2,
-                    gradient: true,
+                    gradient: true
                 }
             }
         },
         barData: [
             {
                 fillColor: '#ffff0039',
-                data: [10, 20, 30, 40, 50, 60, 70, 80, 90, 100],
+                data: [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
             },
             {
                 fillColor: '#ff46ff00',
@@ -49,8 +49,8 @@ export default {
             },
             {
                 fillColor: '#ff009bff',
-                data: [100, 90, 80, 70, 60, 50, 40, 30, 20, 10],
-            },
+                data: [100, 90, 80, 70, 60, 50, 40, 30, 20, 10]
+            }
         ],
         barOps: {
             xAxis: {
@@ -62,14 +62,14 @@ export default {
             yAxis: {
                 min: 0,
                 max: 100,
-                display: false,
-            },
-        },
+                display: false
+            }
+        }
     },
     addLineData() {
         this.$refs.linechart.append({
             serial: 0,
             data: [Math.floor(Math.random() * 100)]
         })
-    },
+    }
 };
